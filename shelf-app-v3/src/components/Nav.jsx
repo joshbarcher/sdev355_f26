@@ -27,6 +27,9 @@ function Nav() {
       <NavLink to="/about" className={navClass}>
         About
       </NavLink>
+      <NavLink to="/books/new" className={navClass}>
+        Add Book
+      </NavLink>
       <JumpToBook />
     </nav>
   );

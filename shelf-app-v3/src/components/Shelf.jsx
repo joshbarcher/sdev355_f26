@@ -89,9 +89,6 @@ function Shelf() {
         value={query}
         onChange={(value) => dispatch({ type: "query_changed", query: value })}
       />
-      <p className="add-link">
-        <Link to="/books/new">Add a book</Link>
-      </p>
 
       <ShelfBody
         loading={loading}
